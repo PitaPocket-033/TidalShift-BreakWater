@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4636454f2a745414d88e825ef9d5432f, type: 3}
+  m_Name: 02_EngineUpgrade
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeId: engine
+  upgradeName: Outboard Engine
+  description: Raises top launch speed for longer crossings.
+  accentColor: {r: 0.98, g: 0.35, b: 0.2, a: 1}
+  baseCost: 85
+  costGrowth: 1.55
+  valuePerLevel: 0.65
+  maxLevel: 8
+  statFormat: +{0:0.##} m/s

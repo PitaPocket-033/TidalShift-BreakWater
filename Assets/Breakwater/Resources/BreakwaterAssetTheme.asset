@@ -1,0 +1,78 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b0c258dfb40bdbb44a5777c7384e20c7, type: 3}
+  m_Name: BreakwaterAssetTheme
+  m_EditorClassIdentifier: Assembly-CSharp::BreakwaterAssetTheme
+  stage0RaftPrefab: {fileID: 1727819592541908, guid: dd89ec18c8b3142a09c6e7131bec79ee, type: 3}
+  stage0Scale: {x: 1.05, y: 1.05, z: 1.05}
+  stage0RotationOffset: {x: 0, y: 0, z: 0}
+  stage0PositionOffset: {x: 0, y: 0.05, z: 0}
+  stage1SailboatPrefab: {fileID: 1466529420572590, guid: c62691e92109943b285ceb186b51cc55, type: 3}
+  stage1Scale: {x: 0.78, y: 0.78, z: 0.78}
+  stage1RotationOffset: {x: 0, y: 0, z: 0}
+  stage1PositionOffset: {x: 0, y: 0.05, z: 0}
+  stage2SpeedboatPrefab: {fileID: 3691402527098106249, guid: 01cde16f53dc18b4ca0c144f6dd055ed, type: 3}
+  stage2Scale: {x: 0.55, y: 0.55, z: 0.55}
+  stage2RotationOffset: {x: 0, y: 90, z: 0}
+  stage2PositionOffset: {x: 0, y: 0.12, z: 0}
+  levelSkyboxes:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  islandPrefabs:
+  - {fileID: 1289211490643456, guid: b1195d70df4a8174c8aa1ae02d07c16d, type: 3}
+  islandScale: 1
+  lighthousePrefabs:
+  - {fileID: 4004246495217869325, guid: 36e32e9e901af234aae180693c2e735f, type: 3}
+  palmTreePrefabs:
+  - {fileID: 4993227503984627757, guid: 0e2c96882afbf9a438cece859507ce3f, type: 3}
+  - {fileID: 3139437855138008337, guid: 85e06a6e8b77e7e42b75e5d7d12ef9fb, type: 3}
+  palmTreeScale: 1
+  coastalRockPrefabs:
+  - {fileID: 100000, guid: 9bfa0c2985bcdca469da2285e0a27429, type: 3}
+  - {fileID: 3908896426618710466, guid: 3d672b1b497d64e48aa47e37b86514bb, type: 3}
+  coastalRockScale: 1
+  pierPrefab: {fileID: 1817871965232294, guid: 310dce852aeb7aa4287807719a31d218, type: 3}
+  lifebuoyPrefab: {fileID: 100000, guid: 924741ea60bf01240a18f2fd42c8d465, type: 3}
+  harborPropPrefabs: []
+  harborPropScale: 1
+  backgroundShipPrefabs:
+  - {fileID: 3691402527098106249, guid: 01cde16f53dc18b4ca0c144f6dd055ed, type: 3}
+  - {fileID: 935778486537790967, guid: 854d8ade6d758cd4e9bca0b3fae20628, type: 3}
+  - {fileID: 1466529420572590, guid: c62691e92109943b285ceb186b51cc55, type: 3}
+  - {fileID: 1727819592541908, guid: dd89ec18c8b3142a09c6e7131bec79ee, type: 3}
+  backgroundShipScale: 1
+  coinPrefab: {fileID: 0}
+  jumpPrefab: {fileID: 986355570429559068, guid: f576ee07779ffde4992a9ad60b06bae5, type: 3}
+  bombPrefab: {fileID: 2612563975838418377, guid: 48bb8c2fee8c5cc428dd4bf97323f0e6, type: 3}
+  invulnShieldPrefab: {fileID: 7852013761308892804, guid: f6027e5784d6eb948829021372da472c, type: 3}
+  rockPrefab: {fileID: 100000, guid: 9bfa0c2985bcdca469da2285e0a27429, type: 3}
+  logPrefab: {fileID: 0}
+  reefPropPrefab: {fileID: 0}
+  bridgePropPrefab: {fileID: 0}
+  cratePrefab: {fileID: 0}
+  coastalPropPrefab: {fileID: 0}
+  customWaterMaterial: {fileID: 0}
+  panelBackgroundSprite: {fileID: 0}
+  cardSprite: {fileID: 0}
+  buttonSprite: {fileID: 0}
+  progressFillSprite: {fileID: 0}
+  menuMusicClip: {fileID: 0}
+  sailingMusicClip: {fileID: 0}
+  levelMusicClips:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
