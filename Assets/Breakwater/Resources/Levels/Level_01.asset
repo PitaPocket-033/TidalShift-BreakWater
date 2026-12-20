@@ -1,0 +1,440 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 25a266c495e9ddc4589f73c53e481a35, type: 3}
+  m_Name: Level_01
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 1
+  levelName: Harbor Mouth
+  subtitle: Calm 1.5km inner channel. Master tide cooldowns & reefs.
+  length: 1480
+  deceleration: 0.045
+  waveAmplitude: 0.14
+  waveFrequency: 1.8
+  tideCooldown: 4
+  tideCharges: 99
+  disasterCount: 1
+  currentStart: 380
+  currentEnd: 880
+  lowCurrent: 0.6
+  highCurrent: 2
+  starTime: 200
+  targetCoins: 18
+  finishBonus: 80
+  distanceRate: 0.08
+  skyColor: {r: 0.64, g: 0.85, b: 0.92, a: 1}
+  lowTideColor: {r: 0.05, g: 0.49, b: 0.57, a: 1}
+  highTideColor: {r: 0.04, g: 0.35, b: 0.58, a: 1}
+  coastColor: {r: 0.43, g: 0.66, b: 0.42, a: 1}
+  tideZones:
+  - startZ: 199
+    endZ: 229
+  - startZ: 395
+    endZ: 425
+  - startZ: 607
+    endZ: 637
+  - startZ: 803
+    endZ: 833
+  - startZ: 1015
+    endZ: 1045
+  - startZ: 1211
+    endZ: 1241
+  placements:
+  - kind: 0
+    x: 0
+    z: 22
+  - kind: 7
+    x: 0
+    z: 38
+  - kind: 3
+    x: -1.8
+    z: 58
+  - kind: 4
+    x: 1.8
+    z: 58
+  - kind: 12
+    x: -4.6
+    z: 98
+  - kind: 13
+    x: 4.6
+    z: 98
+  - kind: 11
+    x: 0
+    z: 106
+  - kind: 11
+    x: 0
+    z: 122
+  - kind: 11
+    x: 0
+    z: 138
+  - kind: 11
+    x: 0
+    z: 154
+  - kind: 0
+    x: -4.6
+    z: 114
+  - kind: 6
+    x: -6
+    z: 132
+  - kind: 0
+    x: -4.6
+    z: 150
+  - kind: 3
+    x: 3.5
+    z: 108
+  - kind: 4
+    x: 5.7
+    z: 108
+  - kind: 14
+    x: 4.6
+    z: 124
+  - kind: 10
+    x: 4.6
+    z: 148
+  - kind: 7
+    x: 4.6
+    z: 166
+  - kind: 0
+    x: 4.6
+    z: 176
+  - kind: 0
+    x: 4.6
+    z: 184
+  - kind: 1
+    x: 0
+    z: 214
+  - kind: 4
+    x: -0.031679988
+    z: 240
+  - kind: 6
+    x: -0.031679988
+    z: 262
+  - kind: 0
+    x: -0.37915412
+    z: 270
+  - kind: 3
+    x: -1.3
+    z: 310
+  - kind: 4
+    x: 1.3
+    z: 310
+  - kind: 8
+    x: -6.4
+    z: 328
+  - kind: 8
+    x: 6.4
+    z: 328
+  - kind: 8
+    x: -6.4
+    z: 344
+  - kind: 8
+    x: 6.4
+    z: 344
+  - kind: 8
+    x: -6.4
+    z: 360
+  - kind: 8
+    x: 6.4
+    z: 360
+  - kind: 5
+    x: 0
+    z: 334
+  - kind: 9
+    x: 0
+    z: 358
+  - kind: 7
+    x: 0
+    z: 374
+  - kind: 0
+    x: 0
+    z: 386
+  - kind: 2
+    x: 0
+    z: 410
+  - kind: 3
+    x: -0.48308498
+    z: 436
+  - kind: 5
+    x: 0
+    z: 456
+  - kind: 0
+    x: -3.0728226
+    z: 466
+  - kind: 12
+    x: 4.6
+    z: 506
+  - kind: 13
+    x: -4.6
+    z: 506
+  - kind: 11
+    x: 0
+    z: 514
+  - kind: 11
+    x: 0
+    z: 530
+  - kind: 11
+    x: 0
+    z: 546
+  - kind: 11
+    x: 0
+    z: 562
+  - kind: 0
+    x: 4.6
+    z: 522
+  - kind: 6
+    x: 6
+    z: 540
+  - kind: 0
+    x: 4.6
+    z: 558
+  - kind: 3
+    x: -5.7
+    z: 516
+  - kind: 4
+    x: -3.5
+    z: 516
+  - kind: 14
+    x: -4.6
+    z: 532
+  - kind: 10
+    x: -4.6
+    z: 556
+  - kind: 7
+    x: -4.6
+    z: 574
+  - kind: 0
+    x: -4.6
+    z: 584
+  - kind: 0
+    x: -4.6
+    z: 592
+  - kind: 1
+    x: 0
+    z: 622
+  - kind: 7
+    x: -1.1019343
+    z: 654
+  - kind: 6
+    x: 2.4487429
+    z: 672
+  - kind: 0
+    x: 2.580506
+    z: 678
+  - kind: 3
+    x: -1.3
+    z: 718
+  - kind: 4
+    x: 1.3
+    z: 718
+  - kind: 8
+    x: -6.4
+    z: 736
+  - kind: 8
+    x: 6.4
+    z: 736
+  - kind: 8
+    x: -6.4
+    z: 752
+  - kind: 8
+    x: 6.4
+    z: 752
+  - kind: 8
+    x: -6.4
+    z: 768
+  - kind: 8
+    x: 6.4
+    z: 768
+  - kind: 5
+    x: 0
+    z: 742
+  - kind: 9
+    x: 0
+    z: 766
+  - kind: 7
+    x: 0
+    z: 782
+  - kind: 0
+    x: 0
+    z: 794
+  - kind: 2
+    x: 0
+    z: 818
+  - kind: 4
+    x: -1.2248873
+    z: 844
+  - kind: 6
+    x: -1.2248873
+    z: 866
+  - kind: 0
+    x: -3.1015794
+    z: 874
+  - kind: 12
+    x: -4.6
+    z: 914
+  - kind: 13
+    x: 4.6
+    z: 914
+  - kind: 11
+    x: 0
+    z: 922
+  - kind: 11
+    x: 0
+    z: 938
+  - kind: 11
+    x: 0
+    z: 954
+  - kind: 11
+    x: 0
+    z: 970
+  - kind: 0
+    x: -4.6
+    z: 930
+  - kind: 6
+    x: -6
+    z: 948
+  - kind: 0
+    x: -4.6
+    z: 966
+  - kind: 3
+    x: 3.5
+    z: 924
+  - kind: 4
+    x: 5.7
+    z: 924
+  - kind: 14
+    x: 4.6
+    z: 940
+  - kind: 10
+    x: 4.6
+    z: 964
+  - kind: 7
+    x: 4.6
+    z: 982
+  - kind: 0
+    x: 4.6
+    z: 992
+  - kind: 0
+    x: 4.6
+    z: 1000
+  - kind: 1
+    x: 0
+    z: 1030
+  - kind: 3
+    x: -0.09742862
+    z: 1056
+  - kind: 5
+    x: 0
+    z: 1076
+  - kind: 0
+    x: 0.14052255
+    z: 1086
+  - kind: 3
+    x: -1.3
+    z: 1126
+  - kind: 4
+    x: 1.3
+    z: 1126
+  - kind: 8
+    x: -6.4
+    z: 1144
+  - kind: 8
+    x: 6.4
+    z: 1144
+  - kind: 8
+    x: -6.4
+    z: 1160
+  - kind: 8
+    x: 6.4
+    z: 1160
+  - kind: 8
+    x: -6.4
+    z: 1176
+  - kind: 8
+    x: 6.4
+    z: 1176
+  - kind: 5
+    x: 0
+    z: 1150
+  - kind: 9
+    x: 0
+    z: 1174
+  - kind: 7
+    x: 0
+    z: 1190
+  - kind: 0
+    x: 0
+    z: 1202
+  - kind: 2
+    x: 0
+    z: 1226
+  - kind: 7
+    x: -0.72608256
+    z: 1258
+  - kind: 6
+    x: 1.6135168
+    z: 1276
+  - kind: 0
+    x: -1.4442106
+    z: 1282
+  - kind: 12
+    x: 4.6
+    z: 1322
+  - kind: 13
+    x: -4.6
+    z: 1322
+  - kind: 11
+    x: 0
+    z: 1330
+  - kind: 11
+    x: 0
+    z: 1346
+  - kind: 11
+    x: 0
+    z: 1362
+  - kind: 11
+    x: 0
+    z: 1378
+  - kind: 0
+    x: 4.6
+    z: 1338
+  - kind: 6
+    x: 6
+    z: 1356
+  - kind: 0
+    x: 4.6
+    z: 1374
+  - kind: 3
+    x: -5.7
+    z: 1332
+  - kind: 4
+    x: -3.5
+    z: 1332
+  - kind: 14
+    x: -4.6
+    z: 1348
+  - kind: 10
+    x: -4.6
+    z: 1372
+  - kind: 7
+    x: -4.6
+    z: 1390
+  - kind: 0
+    x: -4.6
+    z: 1400
+  - kind: 0
+    x: -4.6
+    z: 1408
+  - kind: 0
+    x: 0
+    z: 1438
+  - kind: 0
+    x: 0
+    z: 1456
