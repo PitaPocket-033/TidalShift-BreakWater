@@ -1,0 +1,11 @@
+# Harbor Mouth mechanic cards
+| Mechanic | Input | Rule | Tunable variables | Feedback | Unity implementation | Acceptance test |
+|---|---|---|---|---|---|---|
+| Sling | Drag downward and release | Valid pull scales impulse between two limits | Minimum pull, full pull, impulse range, tier bonus | Power readout and launch tone | Pointer events and Rigidbody impulse | Upward drag stays docked. Short and full pulls yield different speeds. |
+| Float | Launch onto water | Hull follows the local sine surface with damped vertical acceleration | Wave amplitude, frequency, spring, damping | Mesh crests and bobbing hull | Shared height function for water vertices and physics | At rest and in motion the hull settles near the moving surface. |
+| Steer and collect | Hold stick left or right, or A/D | Lateral speed tracks player demand and current. Each coin scores once | Side speed, response, current drift | Coin disappears, count rises and chime plays | Rigidbody and trigger pickups | Cross the same coin twice and receive one pickup. |
+| Distance | Travel toward harbor | Forward displacement determines progress and distance reward | Course length, distance rate, bonus | Live meter and result | Read Rigidbody position | At the harbor progress reaches 100 percent. |
+| Slow stop | Release a weak launch | Drag drains speed. Sustained low speed ends run once | Deceleration, stop threshold, grace period | Failure panel and payout | Fixed-step timer and state guard | A minimum launch stops short. Retry resets boat and run counters. |
+| Shift | Press Shift or tide button | Two changes swap reef and bridge clearance and alter drift | Charges, drift strengths | Color, text and obstacle height | Tide state and triggers | High passes reef, low passes bridge. Third shift has no effect. |
+| Tools | Collect crate then use item | Jump clears low logs twice. Bomb removes one cracked rock ahead | Jump duration and recovery, bomb range | Hull lift, crate tone, obstacle disappears | Timed ability and forward range check | Jump a log. Use bomb outside range, then use it near rock. |
+| Reward | Finish or fail then buy upgrade | Distance and pickups pay once. Upgrade increases next launch | Reward rates, tier limit, cost growth | Wallet and tier display | PlayerPrefs | Restart twice and confirm no duplicate reward. |
