@@ -10,7 +10,7 @@ public static class HarborBuild
     {
         EnsureSceneAndSettings();
 
-        string dir = Path.Combine(Directory.GetCurrentDirectory(), "Builds", "5-A_241976_A4");
+        string dir = Path.Combine(Directory.GetCurrentDirectory(), "Submission", "5A_241976_PROJECT", "Build_Windows");
         if (!Directory.Exists(dir)) Directory.CreateDirectory(dir);
         string dest = Path.Combine(dir, "TidalShiftBreakwater.exe");
 
@@ -33,7 +33,7 @@ public static class HarborBuild
         EnsureSceneAndSettings();
 
         string dest = System.Environment.GetEnvironmentVariable("BREAKWATER_APK");
-        if (string.IsNullOrEmpty(dest)) dest = "Builds/5-A_241976_A4.apk";
+        if (string.IsNullOrEmpty(dest)) dest = "Submission/5A_241976_PROJECT/5A_241976_PROJECT.apk";
         string dir = Path.GetDirectoryName(dest);
         if (!string.IsNullOrEmpty(dir) && !Directory.Exists(dir)) Directory.CreateDirectory(dir);
 
@@ -54,6 +54,9 @@ public static class HarborBuild
     public static void WebGL()
     {
         EnsureSceneAndSettings();
+        PlayerSettings.WebGL.decompressionFallback = true;
+        PlayerSettings.defaultWebScreenWidth = 540;
+        PlayerSettings.defaultWebScreenHeight = 960;
 
         string dest = Path.Combine(Directory.GetCurrentDirectory(), "Builds", "WebGL");
         if (!Directory.Exists(dest)) Directory.CreateDirectory(dest);
